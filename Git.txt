@@ -1,3 +1,4 @@
 First  line of the ofthe terminal
 Second line of the terminal 
 Third line of the terminal
+Adding fourth line to the terminal
