@@ -2,3 +2,4 @@ First  line of the ofthe terminal
 Ading a new feature to the Second line of the terminal 
 Modifying the Third line of the terminal
 Adding fourth line to the terminal
+Adding the remote repository
